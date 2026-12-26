@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: syncspace-collaborative-workspace
+    runtime: node
+    plan: free
+    buildCommand: npm run install:all && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: USE_MEMORY_DB_FALLBACK
+        value: "true"
+      # Optional: Add your MongoDB Atlas URI in the Render dashboard for durable cloud persistence
+      - key: MONGODB_URI
+        sync: false
