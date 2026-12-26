@@ -68,7 +68,7 @@ export function AuthModal({ onAuthenticated, initialShareCode = 'LIVE-DEMO' }) {
           </div>
           <h1>Real-time collaboration built beyond CRUD.</h1>
           <p>
-            Open two browser tabs side by side to experience conflict-free CRDT editing,
+            Experience conflict-free CRDT editing,
             live remote cursors, offline IndexedDB resilience, multiplayer Kanban, and
             server-enforced RBAC.
           </p>
